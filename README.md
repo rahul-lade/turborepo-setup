@@ -4,10 +4,11 @@ This Turborepo starter is maintained by the Turborepo core team.
 
 ## Using this example
 
-Run the following command:
+Run the following command for cloning this setup:
 
 ```sh
-npx create-turbo@latest
+git clone --depth 1 https://github.com/rahul-lade/turborepo-setup.git your-folder && rm -rf your-folder/.git
+
 ```
 
 ## What's inside?
